@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="pt">introduction to js</p>
+    <button id="show">Show</button>
+    <button id="hide">Hide</button>
+    <script>
+        let pt=document.getElementById("pt");
+        let show=document.getElementById("show");
+        let hide=document.getElementById("hide");
+
+        hide.addEventListener("click", function () {
+            pt.style.display = "none";
+        });
+
+        show.addEventListener("click" , function(){
+            pt.style.display="block";
+        });
+
+        
+        
+        
+
+
+
+    </script>
+</body>
+</html>
